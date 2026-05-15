@@ -1,0 +1,15 @@
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб28\WpfFileExplorer\WpfFileExplorer\obj\Debug\WpfFileExplorer.csproj.AssemblyReference.cache
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб28\WpfFileExplorer\WpfFileExplorer\obj\Debug\MainWindow.baml
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб28\WpfFileExplorer\WpfFileExplorer\obj\Debug\MainWindow.g.cs
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб28\WpfFileExplorer\WpfFileExplorer\obj\Debug\App.g.cs
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб28\WpfFileExplorer\WpfFileExplorer\obj\Debug\WpfFileExplorer_MarkupCompile.cache
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб28\WpfFileExplorer\WpfFileExplorer\obj\Debug\WpfFileExplorer.g.resources
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб28\WpfFileExplorer\WpfFileExplorer\obj\Debug\WpfFileExplorer.Properties.Resources.resources
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб28\WpfFileExplorer\WpfFileExplorer\obj\Debug\WpfFileExplorer.csproj.GenerateResource.cache
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб28\WpfFileExplorer\WpfFileExplorer\obj\Debug\WpfFileExplorer.csproj.CoreCompileInputs.cache
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб28\WpfFileExplorer\WpfFileExplorer\bin\Debug\WpfFileExplorer.exe.config
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб28\WpfFileExplorer\WpfFileExplorer\bin\Debug\WpfFileExplorer.exe
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб28\WpfFileExplorer\WpfFileExplorer\bin\Debug\WpfFileExplorer.pdb
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб28\WpfFileExplorer\WpfFileExplorer\obj\Debug\WpfFileExplorer.exe
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб28\WpfFileExplorer\WpfFileExplorer\obj\Debug\WpfFileExplorer.pdb
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб28\WpfFileExplorer\WpfFileExplorer\obj\Debug\WpfFileExplorer.exe.config

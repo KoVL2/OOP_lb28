@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\\u0406\u043D\u0441\u0442\u0438\u0442\u0443\u0442\\\u041F\u041F\u0406\\2 \u043A\u0443\u0440\u0441\\2 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u041F\\\u043B\u043128\\WpfFileExplorer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7A2AAD41-FC75-4B8F-9D57-97CBFEA19094}|WpfFileExplorer\\WpfFileExplorer.csproj|g:\\\u0456\u043D\u0441\u0442\u0438\u0442\u0443\u0442\\\u043F\u043F\u0456\\2 \u043A\u0443\u0440\u0441\\2 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u043128\\wpffileexplorer\\wpffileexplorer\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7A2AAD41-FC75-4B8F-9D57-97CBFEA19094}|WpfFileExplorer\\WpfFileExplorer.csproj|solutionrelative:wpffileexplorer\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A2AAD41-FC75-4B8F-9D57-97CBFEA19094}|WpfFileExplorer\\WpfFileExplorer.csproj|g:\\\u0456\u043D\u0441\u0442\u0438\u0442\u0443\u0442\\\u043F\u043F\u0456\\2 \u043A\u0443\u0440\u0441\\2 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u043128\\wpffileexplorer\\wpffileexplorer\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A2AAD41-FC75-4B8F-9D57-97CBFEA19094}|WpfFileExplorer\\WpfFileExplorer.csproj|solutionrelative:wpffileexplorer\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "G:\\\u0406\u043D\u0441\u0442\u0438\u0442\u0443\u0442\\\u041F\u041F\u0406\\2 \u043A\u0443\u0440\u0441\\2 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u041F\\\u043B\u043128\\WpfFileExplorer\\WpfFileExplorer\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WpfFileExplorer\\MainWindow.xaml",
+              "ToolTip": "G:\\\u0406\u043D\u0441\u0442\u0438\u0442\u0443\u0442\\\u041F\u041F\u0406\\2 \u043A\u0443\u0440\u0441\\2 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u041F\\\u043B\u043128\\WpfFileExplorer\\WpfFileExplorer\\MainWindow.xaml",
+              "RelativeToolTip": "WpfFileExplorer\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-15T16:26:10.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "G:\\\u0406\u043D\u0441\u0442\u0438\u0442\u0443\u0442\\\u041F\u041F\u0406\\2 \u043A\u0443\u0440\u0441\\2 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u041F\\\u043B\u043128\\WpfFileExplorer\\WpfFileExplorer\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfFileExplorer\\MainWindow.xaml.cs",
+              "ToolTip": "G:\\\u0406\u043D\u0441\u0442\u0438\u0442\u0443\u0442\\\u041F\u041F\u0406\\2 \u043A\u0443\u0440\u0441\\2 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041E\u041E\u041F\\\u043B\u043128\\WpfFileExplorer\\WpfFileExplorer\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WpfFileExplorer\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAMwCAAAAAAAAAAAowAcDAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T16:26:08.697Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

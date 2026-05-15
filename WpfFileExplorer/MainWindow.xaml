@@ -1,0 +1,149 @@
+﻿<Window x:Class="WpfFileExplorer.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Файловий менеджер" Height="700" Width="1000"
+        WindowStartupLocation="CenterScreen">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="250"/>
+        </Grid.RowDefinitions>
+
+        <!-- Верхня панель інструментів -->
+        <ToolBar Grid.Row="0">
+            <!-- Навігація -->
+            <Button Name="btnUp" Click="btnUp_Click" ToolTip="Вгору">
+                <TextBlock Text="⬆" FontSize="16"/>
+            </Button>
+            <Button Name="btnRefresh" Click="btnRefresh_Click" ToolTip="Оновити">
+                <TextBlock Text="🔄" FontSize="16"/>
+            </Button>
+            <Separator/>
+
+            <!-- Шлях -->
+            <TextBlock Text="Шлях: " VerticalAlignment="Center"/>
+            <TextBox Name="txtPath" Width="400" Margin="5,0" KeyDown="txtPath_KeyDown"/>
+            <Separator/>
+
+            <!-- Фільтр -->
+            <TextBlock Text="Фільтр: " VerticalAlignment="Center"/>
+            <ComboBox Name="cmbFilter" Width="100" SelectionChanged="cmbFilter_SelectionChanged" IsEditable="True">
+                <ComboBoxItem Content="*.*" IsSelected="True"/>
+                <ComboBoxItem Content="*.txt"/>
+                <ComboBoxItem Content="*.exe"/>
+                <ComboBoxItem Content="*.jpg"/>
+                <ComboBoxItem Content="*.png"/>
+                <ComboBoxItem Content="*.dll"/>
+            </ComboBox>
+            <Separator/>
+
+            <!-- Операції з файлами/папками -->
+            <Button Name="btnCreateFolder" Click="btnCreateFolder_Click" ToolTip="Створити папку">
+                <TextBlock Text="📁+" FontSize="16"/>
+            </Button>
+            <Button Name="btnCreateFile" Click="btnCreateFile_Click" ToolTip="Створити файл">
+                <TextBlock Text="📄+" FontSize="16"/>
+            </Button>
+            <Separator/>
+            <Button Name="btnCopy" Click="btnCopy_Click" ToolTip="Копіювати">
+                <TextBlock Text="📋" FontSize="16"/>
+            </Button>
+            <Button Name="btnMove" Click="btnMove_Click" ToolTip="Перемістити">
+                <TextBlock Text="✂️" FontSize="16"/>
+            </Button>
+            <Button Name="btnDelete" Click="btnDelete_Click" ToolTip="Видалити">
+                <TextBlock Text="🗑" FontSize="16"/>
+            </Button>
+            <Button Name="btnRename" Click="btnRename_Click" ToolTip="Перейменувати">
+                <TextBlock Text="✏️" FontSize="16"/>
+            </Button>
+            <Separator/>
+            <Button Name="btnEditAttributes" Click="btnEditAttributes_Click" ToolTip="Редагувати атрибути">
+                <TextBlock Text="⚙️" FontSize="16"/>
+            </Button>
+            <Button Name="btnEditText" Click="btnEditText_Click" ToolTip="Редагувати текстовий файл">
+                <TextBlock Text="📝" FontSize="16"/>
+            </Button>
+            <Separator/>
+            <Button Name="btnZip" Click="btnZip_Click" ToolTip="Архівувати ZIP">
+                <TextBlock Text="📚" FontSize="16"/>
+            </Button>
+            <Button Name="btnUnzip" Click="btnUnzip_Click" ToolTip="Розпакувати ZIP">
+                <TextBlock Text="📂" FontSize="16"/>
+            </Button>
+        </ToolBar>
+
+        <!-- Центральна частина: дерево + список -->
+        <Grid Grid.Row="1">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="280"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- Дерево дисків та папок -->
+            <TreeView Name="tvDrives" Grid.Column="0" SelectedItemChanged="tvDrives_SelectedItemChanged">
+                <TreeView.ItemContainerStyle>
+                    <Style TargetType="TreeViewItem">
+                        <Setter Property="IsExpanded" Value="False"/>
+                    </Style>
+                </TreeView.ItemContainerStyle>
+            </TreeView>
+
+            <!-- Список файлів та папок -->
+            <ListView Name="lvFiles" Grid.Column="1" MouseDoubleClick="lvFiles_MouseDoubleClick"
+                      SelectionChanged="lvFiles_SelectionChanged">
+                <ListView.View>
+                    <GridView>
+                        <GridViewColumn Header="Назва" Width="250" DisplayMemberBinding="{Binding Name}"/>
+                        <GridViewColumn Header="Тип" Width="80" DisplayMemberBinding="{Binding Type}"/>
+                        <GridViewColumn Header="Розмір" Width="100" DisplayMemberBinding="{Binding Size}"/>
+                        <GridViewColumn Header="Дата зміни" Width="150" DisplayMemberBinding="{Binding Modified}"/>
+                    </GridView>
+                </ListView.View>
+            </ListView>
+        </Grid>
+
+        <!-- Нижня панель: вкладки -->
+        <TabControl Grid.Row="2">
+            <!-- Вкладка 1: Властивості -->
+            <TabItem Header="📄 Властивості">
+                <ScrollViewer>
+                    <TextBlock Name="tbProperties" TextWrapping="Wrap" Margin="5" FontFamily="Consolas"/>
+                </ScrollViewer>
+            </TabItem>
+
+            <!-- Вкладка 2: Зображення -->
+            <TabItem Header="🖼️ Зображення">
+                <ScrollViewer HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Auto">
+                    <Image Name="imgPreview" Stretch="Uniform" MaxWidth="600" MaxHeight="150"/>
+                </ScrollViewer>
+            </TabItem>
+
+            <!-- Вкладка 3: Текстовий вміст (тільки читання) -->
+            <TabItem Header="📖 Текстовий вміст">
+                <TextBox Name="txtFileContent" TextWrapping="Wrap" AcceptsReturn="True" 
+                         VerticalScrollBarVisibility="Auto" IsReadOnly="True" FontFamily="Consolas"/>
+            </TabItem>
+
+            <!-- Вкладка 4: Редагування тексту (читання/запис) -->
+            <TabItem Header="✏️ Редагування тексту">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <TextBlock Grid.Row="0" Text="Редагування текстового файлу (підтримується .txt, .xml, .json, .cs, .html)" 
+                               Margin="5" FontSize="11" Foreground="Gray"/>
+                    <TextBox Name="txtEditContent" Grid.Row="1" TextWrapping="Wrap" AcceptsReturn="True" 
+                             VerticalScrollBarVisibility="Auto" FontFamily="Consolas" Margin="5"/>
+                    <StackPanel Grid.Row="2" Orientation="Horizontal" Margin="5">
+                        <Button Name="btnSaveText" Click="btnSaveText_Click" Content="💾 Зберегти" Width="100" Margin="0,0,10,0"/>
+                        <Button Name="btnCancelEdit" Click="btnCancelEdit_Click" Content="❌ Скасувати" Width="100"/>
+                    </StackPanel>
+                </Grid>
+            </TabItem>
+        </TabControl>
+    </Grid>
+</Window>
